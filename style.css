@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#wrapper{
+height: 100vh;
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+background-image: url(image/brownlady.png);
+display: flex;
+justify-content:space-between ;
+}
+.wrappercontent{
+  padding-top: 2rem;
+  padding-left: 3rem;
+}
+.wrappercontent > h1{ 
+    font-family: "raleway",sans-serif; 
+   color: white;
+   font-weight: 500
+
+}
+.sideTabs{
+   margin-top: 5rem;
+}
+.sideTabs > h1{
+ color: white;
+    text-transform: capitalize;
+    font-size: 27px;
+    font-family: "Bebas Neue" , sans-serif
+
+}
+.sideTabs > h5{
+    color:white ;
+    font-family: "poppins", sans-serif;
+    text-transform: capitalize;
+    font-size: 12px;
+    font-weight: 600;
+    margin-block: 10px;
+}
+.tablinks{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.tablinks > a{
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    opacity: 0.4;
+}
+.formcontent{
+    width: 30%;
+    padding-inline: 1.5rem;
+    padding-block: 1.5rem;
+    background-color: #704415a6;
+}
+.formcontent > span{
+    border: 1px solid white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    float: right;
+}
+.formcontent > span > i{
+    color: white;
+}
+.formcontent > h1{
+    margin-top: 3.5rem;
+    color: white;
+    text-transform: uppercase;
+    font-family: "montserrat", sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+
+}
+.formcontent > p{
+    color: white;
+    text-transform: capitalize;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: "montserrat", sans-serif;
+}
+form{
+    margin-top: 1rem;
+}
+.inputcont{ 
+    border-bottom: 1.7px dotted white;
+    margin-bottom: 1rem;
+}
+.inputcont > label{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: white;
+    font-size: 12px;
+    text-transform: capitalize;
+    font-family: "poppins", sans-serif;
+}
+.inputcont > label > img{
+    width: 20px;
+
+}
+
+.inputcont > input{
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: white;
+}
+.btn{
+    width: 100%;
+    padding: 0.3rem 1rem;
+    border-radius: 35px;
+    border: none;
+    text-transform: capitalize;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.btn > img{
+    width: 22px;
+}
+.socialicons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-block: 1.5rem;
+
+}
+.socialicons > a{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+
+}
+.socialicons > a > img{
+    width: 18px;
+}
+form > h6{
+    text-align: center;
+    color: white;
+    font-weight: 300;
+    font-size: 12px;
+    font-family: "poppins", sans-serif;
+}
+form > h6 >a{
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: capitalize;
+}
